@@ -1,7 +1,7 @@
 [project]
 name = "personal-ops-assistant"
 version = "0.1.0"
-description = "Add your description here"
+description = "Learning project: a personal ops & knowledge AI agent built from scratch with the OpenAI SDK (tool calling, agent loop, RAG, memory, routing, reflection, safety) and served via FastAPI."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
