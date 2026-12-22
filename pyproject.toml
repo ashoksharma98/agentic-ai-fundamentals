@@ -1,0 +1,13 @@
+[project]
+name = "personal-ops-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.4",
+    "openai>=3.68.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.58.0",
+]
